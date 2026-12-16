@@ -17,7 +17,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install fonttools brotli
-      - run: python build.py
+      - run: python build.py live
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Commit if anything changed

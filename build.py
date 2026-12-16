@@ -5,7 +5,7 @@ everywhere and loads nothing from outside. Two panels are live: the merged
 pull requests (GitHub search) and the latest posts (megh.tech RSS). A GitHub
 Action runs this script every day and commits only when something changed.
 
-Run: pip install fonttools brotli && python build.py
+Run: pip install fonttools brotli && python build.py   (add "live" for the two live panels only)
 """
 import base64, html, io, json, os, re, subprocess, urllib.request
 from datetime import datetime
@@ -322,5 +322,7 @@ def buttons():
 if __name__ == "__main__":
     import urllib.parse  # noqa: F401  (used by gh_search)
     os.makedirs(OUT, exist_ok=True)
-    masthead(); lead(); cards(); buttons()
+    import sys
+    if "live" not in sys.argv:  # the daily Action redraws only the live panels
+        masthead(); lead(); cards(); buttons()
     merged(); writing()
