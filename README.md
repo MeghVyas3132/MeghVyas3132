@@ -17,12 +17,10 @@
 
 <a href="https://megh.tech/writing/"><img src="./assets/writing.svg" width="100%" alt="From the writing desk: short stories about bugs fixed in open-source tools, at megh.tech/writing." /></a>
 
-<a href="https://megh.tech"><img src="./assets/footer.svg" width="100%" alt="Fine, we'll ship your laptop. Looking for cloud, platform and SRE roles." /></a>
-
 <p align="center">
-  <a href="https://megh.tech">megh.tech</a> ·
-  <a href="https://www.linkedin.com/in/meghvyas3132">LinkedIn</a> ·
-  <a href="https://x.com/MeghVyas3132">X</a> ·
-  <a href="https://instagram.com/megh.3132">Instagram</a> ·
-  <a href="mailto:megh.vyas@yahoo.com">megh.vyas@yahoo.com</a>
+  <a href="https://megh.tech"><img src="./assets/btn_site.svg" height="44" alt="megh.tech" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/meghvyas3132"><img src="./assets/btn_linkedin.svg" height="44" alt="LinkedIn" /></a>&nbsp;
+  <a href="https://x.com/MeghVyas3132"><img src="./assets/btn_x.svg" height="44" alt="X" /></a>&nbsp;
+  <a href="https://instagram.com/megh.3132"><img src="./assets/btn_instagram.svg" height="44" alt="Instagram" /></a>&nbsp;
+  <a href="mailto:megh.vyas@yahoo.com"><img src="./assets/btn_email.svg" height="44" alt="Email megh.vyas@yahoo.com" /></a>
 </p>

@@ -306,16 +306,21 @@ def writing():
     p.save("writing.svg")
 
 
-def footer():
-    p = Panel(W, 150, "Fine, we'll ship your laptop. Megh Vyas, megh.tech")
-    p.double(40, 26, W - 40)
-    p.text(W / 2, 92, "Fine, we'll ship your laptop.", "head", 40, anchor="middle")
-    p.text(W / 2, 126, "Looking for cloud, platform and SRE roles.  Say hello at megh.tech", "italic", 18, SOFT, "middle")
-    p.save("footer.svg")
+def buttons():
+    """Link buttons under the page: paper chips with an ink border, one per link."""
+    for slug, label in [("site", "MEGH.TECH"), ("linkedin", "LINKEDIN"), ("x", "X"),
+                        ("instagram", "INSTAGRAM"), ("email", "EMAIL")]:
+        tw = width(label, "head", 15) + 1.8 * len(label)
+        w, h = int(tw + 56), 44
+        p = Panel(w, h, label.title() if slug != "site" else "megh.tech")
+        p.add(f'<rect x="1" y="1" width="{w - 2}" height="{h - 2}" fill="none" stroke="{INK}" stroke-width="1.6"/>')
+        p.add(f'<rect x="14" y="19" width="6" height="6" fill="{ACCENT}"/>')
+        p.text(32, 28.5, label, "head", 15, spacing=1.8)
+        p.save(f"btn_{slug}.svg")
 
 
 if __name__ == "__main__":
     import urllib.parse  # noqa: F401  (used by gh_search)
     os.makedirs(OUT, exist_ok=True)
-    masthead(); lead(); cards(); footer()
+    masthead(); lead(); cards(); buttons()
     merged(); writing()
